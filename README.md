@@ -6,7 +6,9 @@ A Python template for a four-layer architecture.
 
 ### Try it in your browser (nothing to install)
 
-1. On the GitHub repository page, select **Code** → **Codespaces** → **Create codespace on main**.
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/psycloneEffect/python-layered-template)
+
+1. Select the button above and create a codespace.
 2. When setup finishes, run the following in the terminal:
 
 ```shell
@@ -86,7 +88,7 @@ CI (`.github/workflows/ci.yml`) runs the same checks, plus the layer dependency 
 
 Create your own repository with **Use this template** on GitHub, then:
 
-1. Change `name` and `description` in `pyproject.toml`, and `name` in `.devcontainer/devcontainer.json`.
+1. Change `name` and `description` in `pyproject.toml`, and `name` in `.devcontainer/devcontainer.json`. Point the Codespaces button in this README to your repository.
 2. Replace the sample code (files with `task` in their names, `presentation/cli.py`, and `tests/e2e/test_run.py`) with your own features, and update the wiring in `project/src/run.py`. Keep `.vscode/tasks.json`, which is not part of the sample.
 3. Run `uv sync` and commit the updated `uv.lock`.
 
