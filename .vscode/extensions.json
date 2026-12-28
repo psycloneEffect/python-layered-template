@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    // Python (language support, completion, debugging, environments)
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-python.vscode-python-envs",
+    // Linting, formatting, and type checking
+    "charliermarsh.ruff",
+    "ms-python.mypy-type-checker",
+    // Docstring generation
+    "njpwerner.autodocstring",
+    // Configuration files (pyproject.toml, GitHub Actions)
+    "tamasfe.even-better-toml",
+    "github.vscode-github-actions"
+  ],
+  // These overlap and conflict with Ruff
+  "unwantedRecommendations": [
+    "ms-python.black-formatter",
+    "ms-python.isort",
+    "ms-python.flake8",
+    "ms-python.pylint"
+  ]
+}
